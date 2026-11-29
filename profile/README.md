@@ -45,14 +45,17 @@ Run it with `fscript hello.fss`, or explore the language in the [browser sandbox
 
 | Repository | What lives here |
 | --- | --- |
-| [FScript](https://github.com/FScriptLang/FScript) | Language, interpreter, compiler, runtime, CLI, language server, and debugger. |
+| [FScript](https://github.com/FScriptLang/FScript) | Language, interpreter, compiler, runtime, CLI, and debugger. |
 | [FScript.Extensibility](https://github.com/FScriptLang/FScript.Extensibility) | Independent SDK for authors of typed host extensions. |
 | [FScript.Numerics](https://github.com/FScriptLang/FScript.Numerics) | Numerical arrays, linear algebra, statistics, and machine learning for .NET and FScript. |
+| [LanguageServer](https://github.com/FScriptLang/LanguageServer) | Independently released language server and editor analysis. |
 | [vscode-extension](https://github.com/FScriptLang/vscode-extension) | VS Code extension, syntax grammar, and editor integration. |
 | [FScriptLang.github.io](https://github.com/FScriptLang/FScriptLang.github.io) | Website, tutorials, and language documentation. |
+| [Playbook](https://github.com/FScriptLang/Playbook) | Organization ownership, dependencies, change impact, and development knowledge for agents and contributors. |
 
 ## Get involved
 
-Try the [examples](https://github.com/FScriptLang/FScript/tree/main/samples), report a problem or suggest a feature in the relevant repository, or contribute code and documentation. Start with that repository's README and contributor instructions.
+Try the [examples](https://github.com/FScriptLang/FScript/tree/main/samples), report a problem or suggest a feature in the relevant repository, or contribute code and documentation. Start with the [Playbook](https://github.com/FScriptLang/Playbook) for organization context,
+then that repository's README and contributor instructions.
 
 FScriptLang is part of [Magnus Opera](https://github.com/MagnusOpera). Package and publisher names retain the Magnus Opera identity, including `MagnusOpera.FScript` on NuGet and `@magnusopera/fscript` on npm.
